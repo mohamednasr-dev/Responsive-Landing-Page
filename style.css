@@ -1,0 +1,181 @@
+    body {
+      font-family: Georgia, serif;
+      background: #fafaf8;
+      color: #1a1a1a;
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ── NAV ── */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 2rem;
+      border-bottom: 1px solid #e5e5e0;
+    }
+
+    .logo { font-size: 1.3rem; font-weight: bold; letter-spacing: -0.03em; }
+
+    nav ul {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    nav ul a { font-size: 0.9rem; color: #555; }
+    nav ul a:hover { color: #1a1a1a; }
+
+    .nav-btn {
+      background: #1a1a1a;
+      color: #fff;
+      padding: 0.5rem 1.2rem;
+      border-radius: 6px;
+      font-size: 0.875rem;
+    }
+    .nav-btn:hover { background: #333; }
+
+    /* ── HERO ── */
+    .hero {
+      text-align: center;
+      padding: 6rem 2rem 5rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      letter-spacing: -0.04em;
+      line-height: 1.1;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 span { color: #2563eb; }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #555;
+      max-width: 480px;
+      margin: 0 auto 2rem;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 0.75rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-solid {
+      background: #2563eb;
+      color: #fff;
+      padding: 0.7rem 1.5rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    .btn-solid:hover { background: #1d4ed8; }
+
+    .btn-outline {
+      border: 1px solid #ccc;
+      padding: 0.7rem 1.5rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      color: #333;
+    }
+    .btn-outline:hover { border-color: #999; }
+
+    /* ── FEATURES ── */
+    .features {
+      padding: 5rem 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .features h2 {
+      text-align: center;
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      letter-spacing: -0.03em;
+      margin-bottom: 3rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #e5e5e0;
+      border-radius: 10px;
+      padding: 1.75rem;
+    }
+
+    .card-icon { font-size: 1.5rem; margin-bottom: 0.75rem; }
+    .card h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+    .card p { font-size: 0.875rem; color: #666; }
+
+    /* ── PRICING ── */
+    .pricing {
+      padding: 5rem 2rem;
+      background: #f0f0eb;
+    }
+
+    .pricing h2 {
+      text-align: center;
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      letter-spacing: -0.03em;
+      margin-bottom: 3rem;
+    }
+
+    .grid-3 { max-width: 900px; margin: 0 auto; }
+
+    .plan {
+      background: #fff;
+      border: 1px solid #e5e5e0;
+      border-radius: 10px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .plan.highlight { border-color: #2563eb; }
+
+    .plan-name { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: #888; }
+    .plan-price { font-size: 2.5rem; font-weight: bold; letter-spacing: -0.04em; }
+    .plan-price span { font-size: 1rem; font-weight: normal; color: #888; }
+
+    .plan ul { list-style: none; font-size: 0.875rem; color: #555; display: flex; flex-direction: column; gap: 0.5rem; }
+    .plan ul li::before { content: "✓  "; color: #2563eb; }
+
+    .plan a {
+      display: block;
+      text-align: center;
+      padding: 0.65rem;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      margin-top: auto;
+    }
+    .plan.highlight a { background: #2563eb; color: #fff; }
+    .plan:not(.highlight) a { border: 1px solid #ccc; color: #333; }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 2.5rem 2rem;
+      border-top: 1px solid #e5e5e0;
+      font-size: 0.85rem;
+      color: #888;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      nav ul { display: none; }
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-btns { flex-direction: column; align-items: center; }
+    }
